@@ -3,6 +3,8 @@
 :icons: font
 :sectnums:
 
+NOTE: *Retired.* This Spring Boot reverse proxy example is preserved as a reference for in-memory caching and cache-hit headers.
+
 A lightweight **caching reverse proxy** built with *Spring Boot*. It forwards requests to an **origin server**, caches responses in-memory, and returns `X-Cache: HIT|MISS` headers.
 
 image:https://img.shields.io/badge/Java-17+-blue[Java 17+] 
