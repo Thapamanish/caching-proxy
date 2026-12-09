@@ -3,7 +3,9 @@
 :icons: font
 :sectnums:
 
-NOTE: *Retired.* This Spring Boot reverse proxy example is preserved as a reference for in-memory caching and cache-hit headers.
+NOTE: *Archived.* This Spring Boot proxy demonstrates how repeated requests can move from an origin fetch to an in-memory cache hit.
+
+The shortest demonstration is the pair of identical curl requests in <<_test_it,Test It>>. Compare the first `X-Cache: MISS` with the second `X-Cache: HIT`. The commands below are the preserved project walkthrough.
 
 A lightweight **caching reverse proxy** built with *Spring Boot*. It forwards requests to an **origin server**, caches responses in-memory, and returns `X-Cache: HIT|MISS` headers.
 
