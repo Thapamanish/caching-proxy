@@ -9,6 +9,8 @@ image:https://img.shields.io/badge/Java-17+-blue[Java 17+]
 image:https://img.shields.io/badge/Spring%20Boot-3.x-green[Spring Boot] 
 image:https://img.shields.io/badge/License-MIT-informational[MIT License]
 
+Send the same request twice to see the difference between an origin fetch and a cache hit. See <<_test_it,Test It>> for the expected headers. The current cache is in memory. TTL and size limits are listed in the roadmap.
+
 == ✨ Features
 * Forward requests to a configurable **origin** (e.g., `http://dummyjson.com`)
 * In-memory caching with `ConcurrentHashMap`
@@ -74,21 +76,6 @@ X-Cache: HIT
 |===
 
 TIP: You can also use environment variables (optional) like `PROXY_PORT` and `PROXY_ORIGIN`.
-
-== 🐳 Docker
-
-=== Build
-[source,bash]
-----
-docker build -t caching-proxy:latest .
-----
-
-=== Run
-[source,bash]
-----
-docker run --rm -p 3000:3000 caching-proxy:latest \
-  --port=3000 --origin=http://dummyjson.com
-----
 
 == 📐 How It Works
 
